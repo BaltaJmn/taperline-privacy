@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://taperline.baltajmn.dev/sitemap.xml
